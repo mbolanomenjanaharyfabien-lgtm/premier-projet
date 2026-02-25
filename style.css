@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, sans-serif;
+}
+div{
+    float: left;
+}
+span{
+    color: rgb(131, 233, 22);
+}
+.liste ul{
+    margin-top: 20px;
+    float: left;
+    margin-left: 500px;
+    word-spacing: 50px; 
+    /* pour mettre en majuscule */
+    text-transform: uppercase;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.liste li{
+   display: inline-block;
+}
+.liste a{
+    text-decoration: none;
+    color: black;
+    font-size: 10px;
+}
+.liste li:hover{
+   color: rgb(131, 233, 22);
+}
+.section1 h1{
+    margin-bottom: 10px;
+    font-family: Eras Medium ITC;
+}
+.section1 p{
+    margin-bottom: 30px;
+}
+.section1{
+    background: url('11.jpg') no-repeat;
+    background-position: center;
+    height: 700px;
+     font-family: Eras Medium ITC;
+}
+.header{
+    background-color: white;
+    width: 100%;
+}
+.logo{
+    margin-left: 100px;
+}
+.div1{
+    color: white;
+    margin-top: 180px;
+    margin-left: 500px;
+    height: 200px;
+    width: 500px;
+    text-align: center;
+}
+.div1 p{
+    font-weight: normal;
+    font-size: 35px;
+}
+.div1 h1{
+    font-size: 30px;
+    font-family: Eras Medium ITC;
+}
+.btn{
+    color: white;
+    background-color: rgb(131, 233, 22);
+    width: 250px;
+    height: 40px;
+}
+.section2{
+    padding: 60px 20px;
+}
+.div2{
+    /* pour fair divise les paragraphe sous form tableau */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    /* pour faire d'espace entre des paragraphe dans la même ligne */
+    gap: 60px;
+    width: 1200px;
+    /* pour faire centrer */
+   
+}
+.left2{
+    display: flex;
+    gap: 20px;
+}
+.left2 p{
+    border-top: 3px solid black;
+    
+}
+.left2 p a{
+    text-decoration: none;
+}
+
+.section3{
+    margin-top: 400px;
+    background: url('divider-bg.jpg') no-repeat;
+    background-position: center;
+    height: 500px;
+}
+.sous_sec3{
+    color: white;
+    margin-left: 200px;
+    margin-top: 100px;
+    width: 800px;
+}
+.sous_sec3 h2{
+    margin-top: 20px;
+}
+.sous_sec3 p{
+    margin-top: 60px;
+}
+
+
+
+.span2{
+    border: 2px solid white;
+    color: black;
+    background-color: white;
+}
+.section4 .left4{
+    width: 550px;
+    padding: 80px;
+}
+.section4 .left4 .span4{
+    font-size: 40px;
+    color: rgb(131, 233, 22);
+}
+.left4 h3{
+    margin-top: 20px;
+}
+.left4 p{
+    margin-top: 20px;
+}
+.section4 .right4{
+    width: 600px;
+    padding: 80px; 
+  
+}
+.span44{
+    color: black;
+    margin-left: 200px;
+}
+.barre{
+    width: 600px;
+    background-color: rgb(239, 224, 224);
+    border-radius: 20px;
+}
+.progress-bar{
+    height: 8px;
+    background:  rgb(131, 233, 22);;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+
+}
+.span5{
+      color: rgb(131, 233, 22);
+}
+.section5 .left5{
+  
+    width: 400px;
+    padding: 40px;
+}
+.section5 .center5{
+ 
+    width: 400px;
+    padding: 40px;   
+}
+.section5 .right5{
+    
+    width: 400px;
+    padding: 40px;
+}
+.figcaption5{
+    margin-left: 40px;
+    width: 400px;
+}
+.div5 h1{
+    text-align: center;
+}
+.div55{
+    margin-left: 150px;
+}
+.div5 p{
+    text-align: center;
+}
+.section6{
+    background: url('newsletter-bg.jpg') no-repeat;
+    background-position: center;
+    height: 420px;
+    margin-top: 1200px;
+}
+.div6{
+    margin-left: 500px;
+    margin-top: 200px;
+    color: white;
+    height: 150px;
+    width: 700px;
+    text-align: center;
+}
+
+.input6{
+    background-color: transparent;
+    border: 2px solid white;
+    height: 40px;
+    width: 400px;
+    margin-left: 100px;
+}
+.input66{
+    background-color:    rgb(131, 233, 22);;
+    border: 2px solid rgb(131, 233, 22);
+    color: white;
+    height: 40px;
+    width: 100px;
+    margin-left: 5px;
+}
+.section7{
+    margin-top: 40px;
+}
+.div7{
+     margin-left: 350px;
+     margin-top: 30px;
+}
+h1{
+    text-align: center;
+}
+li{
+    list-style-type: none;
+}
+.basic{
+    margin-top: 60px;
+    border: 1px solid rgb(238, 224, 224);
+    padding: 20px;
+    text-align: center;
+}
+.basic ul{
+    border-top: 1px solid rgb(238, 224, 224);
+}
+.Standard{
+    margin-top: 70px;
+    border: 1px solid rgb(238, 224, 224);
+    padding: 20px;
+    text-align: center;
+}
+.Standard ul{
+    border-top: 1px solid rgb(238, 224, 224);
+}
+.Proffessional{
+    margin-top: 50px;
+    border: 1px solid rgb(238, 224, 224);
+    padding: 20px;
+    text-align: center;
+}
+.Proffessional ul{
+    border-top: 1px solid rgb(238, 224, 224);
+}
+.Advanced{
+    margin-top: 30px;
+    border: 1px solid rgb(238, 224, 224);
+    padding: 20px;
+    text-align: center;
+}
+.Advanced ul{
+    border-top: 1px solid rgb(238, 224, 224);
+}
+.section8{
+    margin-top: 700px;
+}
+.section8 h1{
+    text-align: center;
+
+}
+.section8 p{
+    margin-left: 550px;
+    margin-top: 80px;
+  
+}
+.span8{
+    border: 1px solid rgb(208, 182, 182);
+    color: black;
+    border-radius: 2px;
+    padding: 16px;
+    margin-left: 20px;
+}
+.image8{
+    padding: 60px;
+}
+.div8{
+     /* pour fair divise les paragraphe sous form tableau */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* pour faire d'espace entre des paragraphe dans la même ligne */
+    gap: 40px;
+    margin: auto;
+    width: 1200px;
+}
+.div8 img{
+    width: 400px;
+    padding: 20px;
+}
+.section9{
+    margin-top: 900px;
+    background: url("contact-bg.jpg") no-repeat;
+    background-position: center;
+    height: 450px;
+}
+.div9{
+    width: 250px;
+    color: white;
+    padding: 40px;
+    margin-left:100px;
+    margin-top: 100px;
+    font-size: 20px;
+}
+.div99{
+    width: 290px;
+    color: white;
+    padding: 40px;
+    margin-left:100px;
+    margin-top: 100px;
+    font-size: 20px;
+}
+.input9{
+    height: 100px;
+    width: 500px;
+    padding: 40px;
+    margin-top: 90px;
+}
+.input99{
+    height: 60px;
+    border-radius: 5px;
+    width: 200px;
+}
+.message9{
+    margin-top: 20px;
+    height: 100px;
+    border-radius: 5px;
+    width: 410px;
+}
+.butt9{
+    margin-top: 20px;
+    margin-left: 380px;
+}
